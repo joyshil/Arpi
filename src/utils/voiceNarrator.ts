@@ -159,7 +159,7 @@ class VoiceNarrator {
 
     const promise = (async () => {
       // 1. Primary: pre-generated Bangladeshi neural voice MP3 directly from /public/assets/voice/
-      const staticRes = await fetch(`/assets/voice/${key}.mp3`);
+      const staticRes = await fetch(`${import.meta.env.BASE_URL}assets/voice/${key}.mp3`);
       if (staticRes.ok) {
         const contentType = staticRes.headers.get('content-type') || '';
         const buf = await staticRes.arrayBuffer();
@@ -170,7 +170,7 @@ class VoiceNarrator {
       }
 
       // 2. Backup: free unlimited Google Translate Bengali TTS endpoint
-      const apiRes = await fetch('/api/voice', {
+      const apiRes = await fetch(`${import.meta.env.BASE_URL}api/voice`, {
         method: 'POST',
         headers: {'Content-Type': 'application/json'},
         body: JSON.stringify({key}),
@@ -217,7 +217,7 @@ class VoiceNarrator {
     requestId: number
   ): void {
     const line = VOICE_LINES[key];
-    const audio = new Audio(`/assets/voice/${key}.mp3`);
+    const audio = new Audio(`${import.meta.env.BASE_URL}assets/voice/${key}.mp3`);
     audio.volume = 1.0;
     audio.preload = 'auto';
     this.activeHtmlAudio = audio;

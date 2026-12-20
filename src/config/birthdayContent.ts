@@ -101,6 +101,9 @@ export interface BirthdayConfig {
   };
 }
 
+const publicAsset = (path: string): string =>
+  `${import.meta.env.BASE_URL}${path.replace(/^\/+/, '')}`;
+
 export const birthdayContent: BirthdayConfig = {
   recipient: {
     name: 'Arpita',
@@ -128,7 +131,7 @@ export const birthdayContent: BirthdayConfig = {
     photos: [
       {
         id: 'arpita-01',
-        src: '/assets/aistudio/image_86e8c2e3.png',
+        src: publicAsset('/assets/aistudio/image_86e8c2e3.png'),
         alt: 'Arpita smiling softly in a bright pink and gold saree surrounded by greenery',
         caption: 'Your beautiful moments.',
         note: 'Effortless grace',
@@ -138,7 +141,7 @@ export const birthdayContent: BirthdayConfig = {
       },
       {
         id: 'arpita-02',
-        src: '/assets/aistudio/image_7d293efb.png',
+        src: publicAsset('/assets/aistudio/image_7d293efb.png'),
         alt: 'Arpita smiling brightly with misty green hills behind her',
         caption: 'A collection of smiles.',
         note: 'Bright horizons',
@@ -149,7 +152,7 @@ export const birthdayContent: BirthdayConfig = {
       },
       {
         id: 'arpita-03',
-        src: '/assets/aistudio/image_2a3c5a9e.png',
+        src: publicAsset('/assets/aistudio/image_2a3c5a9e.png'),
         alt: 'Portrait of Arpita in an embroidered black kurta with calm poise',
         caption: 'Calm poise and quiet charm.',
         note: 'Timeless elegance',
@@ -159,7 +162,7 @@ export const birthdayContent: BirthdayConfig = {
       },
       {
         id: 'arpita-04',
-        src: '/assets/aistudio/image_0612288a.png',
+        src: publicAsset('/assets/aistudio/image_0612288a.png'),
         alt: 'Arpita wearing a traditional white and red-bordered saree with a soft smile',
         caption: 'Grace woven into every frame.',
         note: 'Pure warmth',
@@ -169,7 +172,7 @@ export const birthdayContent: BirthdayConfig = {
       },
       {
         id: 'arpita-05',
-        src: '/assets/aistudio/image_590b7977.png',
+        src: publicAsset('/assets/aistudio/image_590b7977.png'),
         alt: 'Arpita smiling warmly in a radiant red saree and gold earrings',
         caption: 'Radiant in every light.',
         note: 'Glowing smile',
@@ -179,7 +182,7 @@ export const birthdayContent: BirthdayConfig = {
       },
       {
         id: 'arpita-06',
-        src: '/assets/aistudio/image_af8dd410.png',
+        src: publicAsset('/assets/aistudio/image_af8dd410.png'),
         alt: 'Arpita smiling beneath glowing evening fairy lights in a pink patterned saree',
         caption: 'Little moments, beautiful memories.',
         note: 'Evening lights',
@@ -190,7 +193,7 @@ export const birthdayContent: BirthdayConfig = {
       },
       {
         id: 'arpita-07',
-        src: '/assets/aistudio/image_c9dc542b.png',
+        src: publicAsset('/assets/aistudio/image_c9dc542b.png'),
         alt: 'Arpita in teal attire smiling in front of festive decorations',
         caption: 'Festive colors and joyful spirit.',
         note: 'Festive radiance',
@@ -200,7 +203,7 @@ export const birthdayContent: BirthdayConfig = {
       },
       {
         id: 'arpita-08',
-        src: '/assets/aistudio/image_44616d4e.png',
+        src: publicAsset('/assets/aistudio/image_44616d4e.png'),
         alt: 'Arpita smiling softly in a red and turquoise silk saree in warm sunlight',
         caption: 'Sunlight suits you effortlessly.',
         note: 'Golden hours',
@@ -211,7 +214,7 @@ export const birthdayContent: BirthdayConfig = {
       },
       {
         id: 'arpita-09',
-        src: '/assets/aistudio/image_2fdc5e9a.png',
+        src: publicAsset('/assets/aistudio/image_2fdc5e9a.png'),
         alt: 'Arpita quietly reading a book under soft warm lighting',
         caption: 'Quiet pages and peaceful moments.',
         note: 'Gentle soul',
@@ -229,7 +232,7 @@ export const birthdayContent: BirthdayConfig = {
       {
         id: 'memory-01',
         type: 'photo',
-        src: '/assets/aistudio/image_86e8c2e3.png',
+        src: publicAsset('/assets/aistudio/image_86e8c2e3.png'),
         alt: 'Arpita in a pink and gold saree smiling gently',
         title: 'A Favorite Frame',
         caption: 'A quiet photograph worth pausing on for just a little longer.',
@@ -239,8 +242,8 @@ export const birthdayContent: BirthdayConfig = {
       {
         id: 'memory-02',
         type: 'video',
-        src: '/assets/videos/memory-01.mp4',
-        poster: '/assets/aistudio/image_af8dd410.png',
+        src: publicAsset('/assets/videos/memory-01.mp4'),
+        poster: publicAsset('/assets/aistudio/image_af8dd410.png'),
         alt: 'Arpita glowing beneath evening lights in gentle motion',
         title: 'Moments in Motion',
         caption: 'Tap play to enjoy the shimmering evening lights in motion.',
@@ -250,7 +253,7 @@ export const birthdayContent: BirthdayConfig = {
       {
         id: 'memory-03',
         type: 'photo',
-        src: '/assets/aistudio/image_2fdc5e9a.png',
+        src: publicAsset('/assets/aistudio/image_2fdc5e9a.png'),
         alt: 'Arpita peacefully reading a book under warm lights',
         title: 'Stillness & Light',
         caption: 'Some moments deserve to be kept and revisited whenever you smile.',
@@ -260,8 +263,8 @@ export const birthdayContent: BirthdayConfig = {
       {
         id: 'memory-04',
         type: 'video',
-        src: '/assets/videos/memory-02.mp4',
-        poster: '/assets/aistudio/image_44616d4e.png',
+        src: publicAsset('/assets/videos/memory-02.mp4'),
+        poster: publicAsset('/assets/aistudio/image_44616d4e.png'),
         alt: 'Arpita in warm golden sunlight drifting softly in motion',
         title: 'Another Little Clip',
         caption: 'Press play anytime—or replace with your own video later.',
@@ -302,7 +305,7 @@ export const birthdayContent: BirthdayConfig = {
     collagePhotoIds: ['arpita-01', 'arpita-05', 'arpita-06', 'arpita-08'],
   },
   music: {
-    src: '/assets/music/background-music.mp3',
+    src: publicAsset('/assets/music/background-music.mp3'),
     volume: 0.28,
     trackTitle: 'Birthday Melody',
   },
